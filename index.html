@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Project</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="sticky-header">
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">API Data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Grid Section -->
+    <section class="grid-gallery">
+      <div class="card">Card 1</div>
+      <div class="card">Card 2</div>
+      <div class="card">Card 3</div>
+      <div class="card">Card 4</div>
+    </section>
+
+    <!-- Flexbox Section -->
+    <section class="flex-section">
+      <button id="jokeBtn">Get Joke</button>
+      <p id="jokeText">Click button for a random joke...</p>
+    </section>
+
+    <!-- Scroll animation section -->
+    <section class="scroll-section">
+      <h2 class="animate-on-scroll">Amazing Title</h2>
+      <p class="animate-on-scroll">This text will fade in on scroll.</p>
+    </section>
+  </main>
+
+  <!-- Popup -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="closePopup">&times;</span>
+      <h2>Welcome!</h2>
+      <p>This is a themed popup message 🎉</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
